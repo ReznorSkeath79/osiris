@@ -1,0 +1,28 @@
+/* Generated from src/app/globals.css: the rules and keyframes LiveNewsPreviews uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:925 */
+.news-live-dot {
+  animation: news-live-blink 1.6s ease-in-out infinite;
+}
+
+/* globals.css:918 */
+[data-flip="above"] .news-stem-up,
+[data-flip="below"] .news-stem-down,
+[data-flip="none"] .news-stem { display: none; }
+
+/* globals.css:911 */
+.news-tile {
+  transform-origin: 50% 100%;
+  transition: filter 0.18s ease;
+}
+
+/* globals.css:915 */
+.news-tile:hover {
+  filter: brightness(1.1) drop-shadow(0 0 12px color-mix(in srgb, #EC407A 32%, transparent));
+}
+
+/* keyframes */
+@keyframes news-live-blink {
+  0%, 100% { opacity: 1;   box-shadow: 0 0 6px #EC407A; }
+  50%      { opacity: 0.3; box-shadow: 0 0 2px #EC407A; }
+}

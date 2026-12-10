@@ -1,0 +1,2254 @@
+[
+  {
+    "id": "DigitalDonMark",
+    "file": "src/components/DigitalDonMark.tsx",
+    "lines": 15,
+    "category": "brand",
+    "ext": [
+      "react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "DigitalDonMark"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": false,
+    "effort": "S"
+  },
+  {
+    "id": "DonBotScan",
+    "file": "src/components/DonBotScan.tsx",
+    "lines": 156,
+    "category": "brand",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/donbot"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "DonBotScan"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "AircraftCard",
+    "file": "src/components/AircraftCard.tsx",
+    "lines": 301,
+    "category": "cards",
+    "ext": [
+      "lucide-react",
+      "react"
+    ],
+    "internal": [
+      "@/components/ViewBelow",
+      "@/components/ModelView",
+      "@/components/CardBits",
+      "@/lib/aircraft-live",
+      "@/lib/aircraft-models"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "AircraftCard"
+    ],
+    "fetches": [
+      "/api/aircraft/live",
+      "/api/aircraft",
+      "/api/flight-route"
+    ],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "CardBits",
+    "file": "src/components/CardBits.tsx",
+    "lines": 54,
+    "category": "cards",
+    "ext": [
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "colorSafe",
+      "compass",
+      "Field",
+      "PictureToggle"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "SatelliteCard",
+    "file": "src/components/SatelliteCard.tsx",
+    "lines": 217,
+    "category": "cards",
+    "ext": [
+      "lucide-react",
+      "react"
+    ],
+    "internal": [
+      "@/lib/orbit",
+      "@/lib/satellite-live",
+      "@/components/ViewBelow",
+      "@/components/SatelliteModel",
+      "@/components/CardBits"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "SatelliteCard"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "DirectionsBar",
+    "file": "src/components/DirectionsBar.tsx",
+    "lines": 996,
+    "category": "map",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/geosearch",
+      "@/lib/recent-places",
+      "./places"
+    ],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "instrument-sample",
+      "styled-scrollbar",
+      "tool-btn-primary",
+      "tool-glass"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "formatDistance",
+      "haversine",
+      "nextManeuver",
+      "elevationPath",
+      "arrivalTime",
+      "segmentBetween",
+      "formatDuration",
+      "viaRoad",
+      "DirectionsBar"
+    ],
+    "fetches": [
+      "/api/directions",
+      "/api/geo"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "DrawHud",
+    "file": "src/components/DrawHud.tsx",
+    "lines": 137,
+    "category": "map",
+    "ext": [
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/draw",
+      "@/lib/geo"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "DrawHud"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "DrawingToolbar",
+    "file": "src/components/DrawingToolbar.tsx",
+    "lines": 549,
+    "category": "map",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/draw",
+      "@/lib/geo",
+      "@/lib/aoi",
+      "@/lib/watch",
+      "@/lib/aoi-export",
+      "@/lib/cutout"
+    ],
+    "classes": [
+      "glass-panel",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "calculatePolygonArea",
+      "calculatePerimeter",
+      "getNextColor",
+      "DrawingToolbar"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "NavigationView",
+    "file": "src/components/NavigationView.tsx",
+    "lines": 282,
+    "category": "map",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/navigation"
+    ],
+    "classes": [
+      "glass-panel",
+      "tool-glass"
+    ],
+    "anims": [],
+    "exports": [
+      "navDistance",
+      "navDuration",
+      "NavigationView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "OsirisMap",
+    "file": "src/components/OsirisMap.tsx",
+    "lines": 3973,
+    "category": "map",
+    "ext": [
+      "react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/draw",
+      "@/lib/terrain-tiles",
+      "@/lib/live-clouds",
+      "@/lib/live-clouds-layer",
+      "@/lib/wind-layer",
+      "@/lib/oi/globe",
+      "@/lib/oi/highlights",
+      "@/lib/net-intel-arcs",
+      "@/lib/oi/assist/tools",
+      "@/lib/satellite-layer",
+      "@/lib/map-palette",
+      "@/lib/style-tokens",
+      "@/lib/malware-intel",
+      "@/lib/alert-digest",
+      "@/lib/map-popup",
+      "@/lib/popup-visuals",
+      "@/lib/map-click-fx",
+      "@/components/SatelliteCard",
+      "@/components/AircraftCard",
+      "@/lib/orbit",
+      "@/lib/satellite-live",
+      "@/components/CctvPreviews",
+      "@/components/MapControls",
+      "@/components/WindBar",
+      "@/components/RainBar",
+      "@/components/TimeBox",
+      "@/components/LiveNewsPreviews",
+      "@/lib/map-terrain",
+      "@/lib/map-projection",
+      "@/lib/transit-layer",
+      "@/lib/lidar/relief-tiles",
+      "@/lib/basemap/tile-backup",
+      "@/lib/lidar/map-layers",
+      "@/lib/lidar/store"
+    ],
+    "classes": [
+      "osp-seq-axis"
+    ],
+    "anims": [],
+    "exports": [],
+    "fetches": [
+      "/api/conflicts"
+    ],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "places",
+    "file": "src/components/places.tsx",
+    "lines": 123,
+    "category": "map",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/geo"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "kindIcon",
+      "kindLabel",
+      "distanceText",
+      "Highlight",
+      "KindTile",
+      "PlaceRow",
+      "Key"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "RainBar",
+    "file": "src/components/RainBar.tsx",
+    "lines": 570,
+    "category": "map",
+    "ext": [
+      "react",
+      "lucide-react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/live-clouds",
+      "@/lib/wind-layer",
+      "@/components/TimeBox"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "RainBar"
+    ],
+    "fetches": [
+      "/api/rain"
+    ],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "ViewBelow",
+    "file": "src/components/ViewBelow.tsx",
+    "lines": 150,
+    "category": "map",
+    "ext": [
+      "maplibre-gl",
+      "lucide-react",
+      "react"
+    ],
+    "internal": [
+      "@/lib/satellite-view"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "ViewBelow"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "WindBar",
+    "file": "src/components/WindBar.tsx",
+    "lines": 370,
+    "category": "map",
+    "ext": [
+      "react",
+      "lucide-react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/wind-field",
+      "@/lib/wind-layer",
+      "@/lib/wind-gl-layer",
+      "@/lib/wind-particles",
+      "@/components/TimeBox"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "WindBar"
+    ],
+    "fetches": [
+      "/api/wind"
+    ],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "WorldRemote",
+    "file": "src/components/WorldRemote.tsx",
+    "lines": 554,
+    "category": "map",
+    "ext": [
+      "react",
+      "react-dom",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--info",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "WorldRemote"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "CameraViewer",
+    "file": "src/components/CameraViewer.tsx",
+    "lines": 504,
+    "category": "media",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react",
+      "hls.js"
+    ],
+    "internal": [
+      "@/lib/camera-feed",
+      "@/lib/vision/store",
+      "./CameraVision"
+    ],
+    "classes": [],
+    "anims": [
+      "progress-glow-slide"
+    ],
+    "exports": [
+      "CameraViewer",
+      "CameraCard"
+    ],
+    "fetches": [
+      "/api/cctv/resolve"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "CameraVision",
+    "file": "src/components/CameraVision.tsx",
+    "lines": 535,
+    "category": "media",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/camera-wall",
+      "@/lib/vision/detect",
+      "@/lib/vision/analysis",
+      "@/lib/vision/colour",
+      "@/lib/vision/identify",
+      "@/lib/vision/store"
+    ],
+    "classes": [
+      "vision-acquire",
+      "vision-chip",
+      "vision-flash",
+      "vision-grow",
+      "vision-lock",
+      "vision-region",
+      "vision-rise",
+      "vision-sweep",
+      "vision-sweep-loop"
+    ],
+    "anims": [
+      "vision-acquire",
+      "vision-fade",
+      "vision-flash",
+      "vision-grow",
+      "vision-lock",
+      "vision-rise",
+      "vision-sweep"
+    ],
+    "exports": [
+      "CameraVision",
+      "VisionReport",
+      "WallReport"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "CameraWall",
+    "file": "src/components/CameraWall.tsx",
+    "lines": 171,
+    "category": "media",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/camera-wall",
+      "@/lib/vision/store",
+      "./CameraViewer",
+      "./CameraVision"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "CameraWall"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "CctvPreviews",
+    "file": "src/components/CctvPreviews.tsx",
+    "lines": 477,
+    "category": "media",
+    "ext": [
+      "react",
+      "lucide-react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/camera-preview",
+      "@/lib/map-tile-layout"
+    ],
+    "classes": [
+      "cctv-stem",
+      "cctv-stem-down",
+      "cctv-stem-up",
+      "cctv-tile"
+    ],
+    "anims": [
+      "scan-line-sweep"
+    ],
+    "exports": [],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "LiveNewsPreviews",
+    "file": "src/components/LiveNewsPreviews.tsx",
+    "lines": 368,
+    "category": "media",
+    "ext": [
+      "react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/use-live-video",
+      "@/lib/map-tile-layout"
+    ],
+    "classes": [
+      "news-live-dot",
+      "news-stem",
+      "news-stem-down",
+      "news-stem-up",
+      "news-tile"
+    ],
+    "anims": [
+      "news-live-blink"
+    ],
+    "exports": [
+      "embedUrl"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "SpaceCam",
+    "file": "src/components/SpaceCam.tsx",
+    "lines": 239,
+    "category": "media",
+    "ext": [
+      "react",
+      "react-dom",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "SpaceCam"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/anchors",
+    "file": "src/components/oi/anchors.tsx",
+    "lines": 183,
+    "category": "oi",
+    "ext": [
+      "framer-motion"
+    ],
+    "internal": [
+      "@/lib/oi/forecast",
+      "@/lib/oi/quant",
+      "@/lib/oi/state",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms",
+      "./fan",
+      "./ladder",
+      "./record"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "hasAnchors",
+      "Anchors"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/assist/AssistView",
+    "file": "src/components/oi/assist/AssistView.tsx",
+    "lines": 399,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/client",
+      "@/lib/oi/assist/client",
+      "@/lib/oi/assist/protocol",
+      "@/lib/oi/assist/tools",
+      "@/lib/oi/state",
+      "../theme",
+      "../atoms",
+      "./voice"
+    ],
+    "classes": [
+      "oi-btn"
+    ],
+    "anims": [],
+    "exports": [
+      "AssistView"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "oi/assist/voice",
+    "file": "src/components/oi/assist/voice.ts",
+    "lines": 95,
+    "category": "oi",
+    "ext": [
+      "react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "useDictation",
+      "speak",
+      "canSpeak"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/atoms",
+    "file": "src/components/oi/atoms.tsx",
+    "lines": 203,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/forecast",
+      "@/lib/oi/objects",
+      "@/lib/oi/state",
+      "@/lib/oi/types",
+      "./theme"
+    ],
+    "classes": [
+      "active",
+      "layer-toggle"
+    ],
+    "anims": [],
+    "exports": [
+      "OiMark",
+      "IconButton",
+      "TextButton",
+      "Switch",
+      "Segmented",
+      "Overline",
+      "SectionTitle",
+      "Empty",
+      "Kbd",
+      "Avatar",
+      "PointTag",
+      "STANCE",
+      "StanceTag",
+      "LINK_ICON",
+      "iconFor",
+      "TypeIcon",
+      "accentFor",
+      "Mentions"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/engine",
+    "file": "src/components/oi/engine.tsx",
+    "lines": 433,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/providers",
+      "@/lib/oi/depths",
+      "@/lib/oi/client",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms",
+      "./ModelPicker"
+    ],
+    "classes": [
+      "oi-btn",
+      "oi-btn-primary"
+    ],
+    "anims": [],
+    "exports": [
+      "EnginePill",
+      "EngineSheet",
+      "AskForm"
+    ],
+    "fetches": [
+      "/api/oi/trending"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/fan",
+    "file": "src/components/oi/fan.tsx",
+    "lines": 99,
+    "category": "oi",
+    "ext": [
+      "react"
+    ],
+    "internal": [
+      "@/lib/oi/quant",
+      "@/lib/oi/state",
+      "./theme"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "WORLD_COLORS",
+      "PriceFan"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/GraphView",
+    "file": "src/components/oi/GraphView.tsx",
+    "lines": 513,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/graph",
+      "@/lib/oi/objects",
+      "@/lib/oi/research",
+      "@/lib/oi/state",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms"
+    ],
+    "classes": [
+      "hud-text",
+      "oi-graph-in",
+      "oi-graph-ping"
+    ],
+    "anims": [
+      "oi-edge-in",
+      "oi-graph-in",
+      "oi-graph-ping"
+    ],
+    "exports": [
+      "GraphView"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "oi/ladder",
+    "file": "src/components/oi/ladder.tsx",
+    "lines": 92,
+    "category": "oi",
+    "ext": [
+      "react"
+    ],
+    "internal": [
+      "@/lib/oi/ladder",
+      "@/lib/oi/quant",
+      "@/lib/oi/state",
+      "./theme"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "LadderChart"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/lists",
+    "file": "src/components/oi/lists.tsx",
+    "lines": 485,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/client",
+      "@/lib/oi/state",
+      "@/lib/oi/forecast",
+      "@/lib/oi/research",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms",
+      "./report",
+      "./quotes",
+      "./fan",
+      "@/lib/oi/quant"
+    ],
+    "classes": [
+      "oi-glass",
+      "oi-select"
+    ],
+    "anims": [],
+    "exports": [
+      "RunTabs",
+      "periodReached",
+      "pooledLabel",
+      "SimFeed",
+      "WorldPrice",
+      "EventRow",
+      "MoveRow",
+      "ActorsList",
+      "Legend",
+      "LineGlyph",
+      "Row",
+      "WorldList",
+      "ContextList",
+      "AskBox",
+      "HistoryList"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/ModelPicker",
+    "file": "src/components/oi/ModelPicker.tsx",
+    "lines": 186,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/providers",
+      "@/lib/oi/models",
+      "./theme"
+    ],
+    "classes": [
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "ModelPicker"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/ModeSwitch",
+    "file": "src/components/oi/ModeSwitch.tsx",
+    "lines": 61,
+    "category": "oi",
+    "ext": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "./theme"
+    ],
+    "classes": [
+      "animate-osiris-pulse"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "modeAccent",
+      "modeTint",
+      "ModeSwitch"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/ObjectSearch",
+    "file": "src/components/oi/ObjectSearch.tsx",
+    "lines": 70,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/objects",
+      "@/lib/oi/state",
+      "./theme",
+      "./atoms"
+    ],
+    "classes": [
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "ObjectSearch"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/ObjectView",
+    "file": "src/components/oi/ObjectView.tsx",
+    "lines": 584,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/forecast",
+      "@/lib/oi/objects",
+      "@/lib/oi/research",
+      "@/lib/oi/state",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms",
+      "./lists",
+      "./quotes",
+      "@/lib/oi/sources",
+      "@/lib/oi/quant"
+    ],
+    "classes": [
+      "oi-btn",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "ObjectView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/quotes",
+    "file": "src/components/oi/quotes.tsx",
+    "lines": 98,
+    "category": "oi",
+    "ext": [
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/state",
+      "@/lib/oi/types",
+      "./theme",
+      "./atoms"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "sourceLabel",
+      "SOURCE_KIND",
+      "SourceLink",
+      "PushTag",
+      "Verbatim",
+      "Quotes"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/record",
+    "file": "src/components/oi/record.tsx",
+    "lines": 53,
+    "category": "oi",
+    "ext": [],
+    "internal": [
+      "@/lib/oi/quant",
+      "@/lib/oi/state",
+      "./theme"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "TrackRecord"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/report",
+    "file": "src/components/oi/report.tsx",
+    "lines": 286,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/client",
+      "@/lib/oi/forecast",
+      "@/lib/oi/state",
+      "./theme",
+      "./atoms",
+      "./quotes",
+      "./anchors",
+      "@/lib/oi/sources"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "ReportBody"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "oi/run",
+    "file": "src/components/oi/run.tsx",
+    "lines": 419,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/client",
+      "@/lib/oi/state",
+      "@/lib/oi/forecast",
+      "@/lib/oi/trace",
+      "./theme",
+      "./atoms"
+    ],
+    "classes": [
+      "animate-osiris-pulse"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "PhaseRail",
+      "StatusLine",
+      "Chip",
+      "Controls",
+      "RunHead",
+      "Verdict",
+      "Connecting",
+      "InjectBox",
+      "UsageLine"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/TableView",
+    "file": "src/components/oi/TableView.tsx",
+    "lines": 223,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/objects",
+      "@/lib/oi/research",
+      "@/lib/oi/state",
+      "./theme",
+      "./atoms",
+      "./quotes"
+    ],
+    "classes": [
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "TableView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/theme",
+    "file": "src/components/oi/theme.ts",
+    "lines": 105,
+    "category": "oi",
+    "ext": [],
+    "internal": [
+      "@/lib/oi/types"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "T",
+      "ANCHOR",
+      "gold",
+      "alt",
+      "blue",
+      "ivory",
+      "tint",
+      "toneColor",
+      "toneInk",
+      "leanTo",
+      "LABEL",
+      "FIELD",
+      "SOLID",
+      "pct",
+      "initials",
+      "shortName",
+      "KIND_LABEL",
+      "KIND_SHORT",
+      "ago",
+      "fit",
+      "smooth"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": false,
+    "effort": "M"
+  },
+  {
+    "id": "oi/TimelineView",
+    "file": "src/components/oi/TimelineView.tsx",
+    "lines": 270,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/forecast",
+      "@/lib/oi/timeline",
+      "@/lib/oi/state",
+      "./theme",
+      "@/lib/oi/quant",
+      "./atoms"
+    ],
+    "classes": [
+      "animate-osiris-pulse",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "TimelineView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "oi/TraceView",
+    "file": "src/components/oi/TraceView.tsx",
+    "lines": 96,
+    "category": "oi",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/trace",
+      "@/lib/oi/state",
+      "./theme",
+      "./atoms"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "TraceView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "oi/Workspace",
+    "file": "src/components/oi/Workspace.tsx",
+    "lines": 271,
+    "category": "oi",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/client",
+      "@/lib/oi/layout",
+      "@/lib/oi/research",
+      "@/lib/oi/state",
+      "@/lib/oi/trace",
+      "@/components/ErrorBoundary",
+      "./theme",
+      "./atoms",
+      "./run",
+      "./report",
+      "./lists",
+      "./ObjectView",
+      "./TraceView",
+      "./GraphView",
+      "./TimelineView",
+      "./TableView",
+      "./ObjectSearch",
+      "./ModeSwitch"
+    ],
+    "classes": [
+      "glass-panel",
+      "hud-text",
+      "oi-glass",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "STAGES",
+      "Workspace"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "AiOverview",
+    "file": "src/components/AiOverview.tsx",
+    "lines": 293,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/alert-digest"
+    ],
+    "classes": [
+      "animate-osiris-pulse"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "AiOverview"
+    ],
+    "fetches": [
+      "/api/ai/overview"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "ArcGISPanel",
+    "file": "src/components/ArcGISPanel.tsx",
+    "lines": 665,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/components/lidar/LidarPanel",
+      "@/lib/lidar/store"
+    ],
+    "classes": [
+      "skeleton-shimmer",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "skeleton-sweep"
+    ],
+    "exports": [
+      "ArcGISPanel"
+    ],
+    "fetches": [
+      "/api/arcgis"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "ChainBrief",
+    "file": "src/components/ChainBrief.tsx",
+    "lines": 238,
+    "category": "panels",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [],
+    "fetches": [
+      "/api/chain/daily",
+      "/api/ai/overview"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "FingerprintSearch",
+    "file": "src/components/FingerprintSearch.tsx",
+    "lines": 924,
+    "category": "panels",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/fingerprint"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "useFingerprintSearch",
+      "FingerprintSearch"
+    ],
+    "fetches": [
+      "/api/osint/fingerprint",
+      "/api/osint/leaks",
+      "/api/osint/dns",
+      "/api/osint/phone"
+    ],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "FlightWatchPanel",
+    "file": "src/components/FlightWatchPanel.tsx",
+    "lines": 306,
+    "category": "panels",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "glass-panel"
+    ],
+    "anims": [],
+    "exports": [
+      "greatCircleKm",
+      "onCorridor",
+      "resolveEndpoints",
+      "toFeet",
+      "formatAlt",
+      "FlightWatchPanel"
+    ],
+    "fetches": [
+      "/api/aircraft",
+      "/api/flight-route"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "IntelFeed",
+    "file": "src/components/IntelFeed.tsx",
+    "lines": 176,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--critical",
+      "gotham-tag--info",
+      "hud-text",
+      "risk-critical",
+      "risk-high",
+      "risk-low",
+      "risk-medium",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "IntelFeed"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "LayerPanel",
+    "file": "src/components/LayerPanel.tsx",
+    "lines": 574,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "./StyleStudio",
+      "@/lib/map-terrain"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "LiveAlerts",
+    "file": "src/components/LiveAlerts.tsx",
+    "lines": 1227,
+    "category": "panels",
+    "ext": [
+      "react",
+      "react-dom",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "./AiOverview",
+      "@/lib/alert-digest"
+    ],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--high",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "toWarning",
+      "urgency",
+      "expiryLabel",
+      "LiveAlerts"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "MarketChart",
+    "file": "src/components/MarketChart.tsx",
+    "lines": 254,
+    "category": "panels",
+    "ext": [
+      "react",
+      "lightweight-charts",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "MarketChart"
+    ],
+    "fetches": [
+      "/api/markets/history"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "MarketsPanel",
+    "file": "src/components/MarketsPanel.tsx",
+    "lines": 713,
+    "category": "panels",
+    "ext": [
+      "react",
+      "react-dom",
+      "next",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "./AiOverview",
+      "./DonBotScan",
+      "./DigitalDonMark",
+      "@/lib/markets"
+    ],
+    "classes": [
+      "active",
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--classified",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "MarketsPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "OiPanel",
+    "file": "src/components/OiPanel.tsx",
+    "lines": 263,
+    "category": "panels",
+    "ext": [
+      "react",
+      "react-dom",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/oi/providers",
+      "@/lib/oi/client",
+      "@/lib/oi/research",
+      "./oi/theme",
+      "./oi/atoms",
+      "./oi/ModeSwitch",
+      "./oi/assist/AssistView",
+      "@/lib/oi/assist/client",
+      "./oi/engine",
+      "./oi/run",
+      "./oi/lists",
+      "./oi/ObjectView",
+      "./oi/Workspace"
+    ],
+    "classes": [
+      "glass-panel",
+      "hud-text",
+      "oi-glass",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "OiPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "OsintPanel",
+    "file": "src/components/OsintPanel.tsx",
+    "lines": 1760,
+    "category": "panels",
+    "ext": [
+      "react",
+      "react-dom",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/osint-utils",
+      "@/components/ChainBrief",
+      "@/components/FingerprintSearch",
+      "@/components/DonBotScan",
+      "@/components/DigitalDonMark"
+    ],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--classified",
+      "gotham-tag--info",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [
+      "osiris-pulse",
+      "sweep-pulse"
+    ],
+    "exports": [],
+    "fetches": [
+      "/api/osint/cve",
+      "/api/geo",
+      "/api/osint/sweep",
+      "/api/osint/portscan",
+      "/api/osint/dns",
+      "/api/osint/certs",
+      "/api/osint/whois",
+      "/api/osint/threats",
+      "/api/osint/bgp",
+      "/api/osint/mac",
+      "/api/osint/phone",
+      "/api/osint/crypto",
+      "/api/osint/username",
+      "/api/osint/github",
+      "/api/scanner",
+      "/api/osint/ip"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "ScmPanel",
+    "file": "src/components/ScmPanel.tsx",
+    "lines": 132,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--critical",
+      "hud-text",
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "ScmPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "SharePanel",
+    "file": "src/components/SharePanel.tsx",
+    "lines": 165,
+    "category": "panels",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "glass-panel",
+      "hud-text",
+      "osiris-glow"
+    ],
+    "anims": [],
+    "exports": [
+      "SharePanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "ErrorBoundary",
+    "file": "src/components/ErrorBoundary.tsx",
+    "lines": 62,
+    "category": "shell",
+    "ext": [
+      "react"
+    ],
+    "internal": [
+      "@/lib/chunk-reload"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "ErrorBoundary"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "GlobalStatusBar",
+    "file": "src/components/GlobalStatusBar.tsx",
+    "lines": 249,
+    "category": "shell",
+    "ext": [
+      "react",
+      "next",
+      "framer-motion"
+    ],
+    "internal": [],
+    "classes": [
+      "animate-ticker"
+    ],
+    "anims": [
+      "ticker-scroll"
+    ],
+    "exports": [
+      "GlobalStatusBar"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "KeyboardShortcuts",
+    "file": "src/components/KeyboardShortcuts.tsx",
+    "lines": 75,
+    "category": "shell",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "glass-panel",
+      "osiris-glow"
+    ],
+    "anims": [],
+    "exports": [
+      "KeyboardShortcuts"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "MapControls",
+    "file": "src/components/MapControls.tsx",
+    "lines": 89,
+    "category": "shell",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react",
+      "maplibre-gl"
+    ],
+    "internal": [
+      "@/lib/map-camera-controls"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "MapControls"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "ScaleBar",
+    "file": "src/components/ScaleBar.tsx",
+    "lines": 61,
+    "category": "shell",
+    "ext": [
+      "react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "scaleFor",
+      "ScaleBar"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "SearchBar",
+    "file": "src/components/SearchBar.tsx",
+    "lines": 332,
+    "category": "shell",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/geosearch",
+      "@/lib/recent-places",
+      "./places"
+    ],
+    "classes": [
+      "active",
+      "glass-panel",
+      "styled-scrollbar",
+      "tool-glass",
+      "tool-scan"
+    ],
+    "anims": [
+      "tool-scan"
+    ],
+    "exports": [
+      "SearchBar"
+    ],
+    "fetches": [
+      "/api/geo"
+    ],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "SupportMenu",
+    "file": "src/components/SupportMenu.tsx",
+    "lines": 111,
+    "category": "shell",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "SupportMenu"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "TimeBox",
+    "file": "src/components/TimeBox.tsx",
+    "lines": 283,
+    "category": "shell",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "DOCK",
+      "DAYS",
+      "MONTHS",
+      "pad",
+      "clock",
+      "zulu",
+      "BoxShell",
+      "TimeReadout",
+      "AtCentre",
+      "TimeTrack",
+      "TextButton",
+      "IconButton",
+      "Tune",
+      "Choice",
+      "Legend",
+      "ResetButton"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "TokenPanel",
+    "file": "src/components/TokenPanel.tsx",
+    "lines": 67,
+    "category": "shell",
+    "ext": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "glass-panel"
+    ],
+    "anims": [],
+    "exports": [
+      "TokenPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "ViewPresets",
+    "file": "src/components/ViewPresets.tsx",
+    "lines": 56,
+    "category": "shell",
+    "ext": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [],
+    "classes": [
+      "animate-osiris-pulse",
+      "glass-panel",
+      "gotham-tag",
+      "gotham-tag--critical",
+      "hud-text"
+    ],
+    "anims": [
+      "osiris-pulse"
+    ],
+    "exports": [
+      "ViewPresets"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "cutout/CutoutView",
+    "file": "src/components/cutout/CutoutView.tsx",
+    "lines": 381,
+    "category": "three-d",
+    "ext": [
+      "react",
+      "next",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/components/CameraViewer",
+      "@/lib/cutout",
+      "@/lib/cutout-terrain",
+      "@/lib/cutout-scene",
+      "@/lib/cutout-data",
+      "@/lib/cutout-water",
+      "@/lib/cutout-hydro",
+      "@/lib/lidar/rain",
+      "@/lib/lidar/usgs",
+      "./WaterPanel"
+    ],
+    "classes": [
+      "styled-scrollbar"
+    ],
+    "anims": [],
+    "exports": [
+      "CutoutView"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "cutout/WaterPanel",
+    "file": "src/components/cutout/WaterPanel.tsx",
+    "lines": 256,
+    "category": "three-d",
+    "ext": [
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/lidar/rain",
+      "@/lib/cutout-water",
+      "@/lib/cutout-hydro",
+      "@/lib/lidar/usgs"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "clock",
+      "depthText",
+      "WaterPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "S"
+  },
+  {
+    "id": "lidar/FieldView3D",
+    "file": "src/components/lidar/FieldView3D.tsx",
+    "lines": 442,
+    "category": "three-d",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/lidar/store",
+      "@/lib/lidar/rain",
+      "@/lib/lidar/usgs"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "FieldView3D"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "lidar/LidarPanel",
+    "file": "src/components/lidar/LidarPanel.tsx",
+    "lines": 610,
+    "category": "three-d",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/lidar/store",
+      "@/lib/lidar/relief-tiles",
+      "@/lib/lidar/usgs",
+      "@/lib/lidar/grid"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "LidarPanel"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  },
+  {
+    "id": "ModelView",
+    "file": "src/components/ModelView.tsx",
+    "lines": 150,
+    "category": "three-d",
+    "ext": [
+      "react"
+    ],
+    "internal": [],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "ModelView"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "SatelliteModel",
+    "file": "src/components/SatelliteModel.tsx",
+    "lines": 30,
+    "category": "three-d",
+    "ext": [
+      "react"
+    ],
+    "internal": [
+      "@/components/ModelView",
+      "@/lib/satellite-models"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [
+      "SatelliteModel"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "StyleStudio",
+    "file": "src/components/StyleStudio.tsx",
+    "lines": 477,
+    "category": "three-d",
+    "ext": [
+      "react",
+      "react-dom",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/map-palette",
+      "@/lib/style-tokens",
+      "./StyleStudioStage"
+    ],
+    "classes": [],
+    "anims": [],
+    "exports": [],
+    "fetches": [],
+    "usesWebGL": false,
+    "client": true,
+    "effort": "M"
+  },
+  {
+    "id": "StyleStudioStage",
+    "file": "src/components/StyleStudioStage.tsx",
+    "lines": 480,
+    "category": "three-d",
+    "ext": [
+      "react",
+      "lucide-react"
+    ],
+    "internal": [
+      "@/lib/map-palette",
+      "@/lib/style-tokens"
+    ],
+    "classes": [
+      "animate-osiris-pulse",
+      "btn-tactical",
+      "btn-tactical--cyan",
+      "notification-pulse",
+      "notification-pulse--gold",
+      "stat-value-glow",
+      "threat-badge-critical",
+      "threat-badge-high",
+      "threat-badge-nominal"
+    ],
+    "anims": [
+      "btn-flash",
+      "notification-ring",
+      "osiris-pulse",
+      "threat-pulse-critical",
+      "threat-pulse-high"
+    ],
+    "exports": [
+      "StyleStudioStage",
+      "StyleStudioExample"
+    ],
+    "fetches": [],
+    "usesWebGL": true,
+    "client": true,
+    "effort": "L"
+  }
+]

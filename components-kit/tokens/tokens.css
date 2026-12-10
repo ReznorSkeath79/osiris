@@ -1,0 +1,82 @@
+/* Generated from src/app/globals.css:7. Fonts: JetBrains Mono (HUD) + Inter (body) from Google Fonts. */
+:root {
+  --gold-rgb: 212, 175, 55;
+  --cyan-rgb: 0, 229, 255;
+  /* ── Core Palette ── */
+  --bg-void: #04040A;
+  --bg-primary: #06060C;
+  --bg-secondary: #0C0E1A;
+  --bg-tertiary: #121628;
+  --bg-panel: rgba(8, 10, 20, 0.88);
+  --bg-panel-solid: #0C0E1A;
+
+  /* ── Gold Accent (Eye of Horus) ── */
+  --gold-primary: #D4AF37;
+  --gold-light: #F0D060;
+  --gold-dim: #8B7325;
+  --gold-glow: rgba(var(--gold-rgb), 0.3);
+
+  /* ── Cyan Intel Stream ── */
+  --cyan-primary: #00E5FF;
+  --cyan-dim: #006B7A;
+  --cyan-glow: rgba(var(--cyan-rgb), 0.15);
+
+  /* ── Alert Colors ── */
+  --alert-red: #FF3D3D;
+  --alert-orange: #FF9500;
+  --alert-green: #00E676;
+  --alert-blue: #448AFF;
+
+  /* ── Accent Colors (layer-specific) ── */
+  --accent-weather: #E040FB;
+  --accent-nuclear: #76FF03;
+
+  /* ── Map Layers ──
+     What the map itself draws with. Mirrored in src/lib/map-palette.ts, which
+     reads these back; the two copies are pinned together by its tests. */
+  --map-cctv: #00e676;
+  --map-sat-comms: #00e676;
+  --map-sat-military: #ff3d3d;
+  --map-sat-navigation: #448aff;
+  --map-sat-earth: #90ee90;
+  --map-sat-science: #ffd700;
+  --map-sat-other: #00e5ff;
+  --map-flight-civil: #00e5ff;
+  --map-flight-private: #ffd700;
+  --map-flight-gov: #ff9500;
+  --map-flight-military: #ff0000;
+  --map-flight-unknown: #546e7a;
+  --map-oi-support: #b388ff;
+  --map-oi-oppose: #ff5ccb;
+  --map-oi-neutral: #8c7cff;
+  --map-net-intel: #000000;
+
+  /* ── Borders ── */
+  --border-primary: rgba(var(--gold-rgb), 0.15);
+  --border-secondary: rgba(var(--gold-rgb), 0.08);
+  --border-active: rgba(var(--gold-rgb), 0.4);
+  --border-cyan: rgba(var(--cyan-rgb), 0.2);
+
+  /* ── Text ── */
+  --text-primary: #E8E6E0;
+  --text-secondary: #9B978E;
+  --text-muted: #5C5A54;
+  --text-heading: #F5F0E0;
+  --text-gold: #D4AF37;
+  --text-cyan: #00E5FF;
+
+  /* ── Scrollbar ── */
+  --scrollbar-thumb: rgba(var(--gold-rgb), 0.2);
+  --scrollbar-thumb-hover: rgba(var(--gold-rgb), 0.4);
+
+  /* ── Hover ── */
+  --hover-accent: rgba(var(--gold-rgb), 0.08);
+
+  /* ── Fonts ── */
+  --font-hud: 'JetBrains Mono', 'Courier New', monospace;
+  --font-body: 'Inter', -apple-system, sans-serif;
+
+  /* ── Spacing (responsive) ── */
+  --panel-gap: 12px;
+  --edge-pad: 20px;
+}

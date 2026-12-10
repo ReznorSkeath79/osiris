@@ -1,0 +1,10 @@
+/* Generated from src/app/globals.css: the rules and keyframes oi/ModeSwitch uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:303 */
+.animate-osiris-pulse { animation: osiris-pulse 2s ease-in-out infinite; }
+
+/* keyframes */
+@keyframes osiris-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

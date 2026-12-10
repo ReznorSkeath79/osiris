@@ -1,0 +1,44 @@
+/* Generated from src/app/globals.css: the rules and keyframes oi/ObjectView uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:2806 */
+.oi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 7px;
+  font-family: var(--font-hud);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  border: 1px solid rgba(var(--gold-rgb), 0.35);
+  background: rgba(var(--gold-rgb), 0.06);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+/* globals.css:2823 */
+.oi-btn:hover { background: rgba(var(--gold-rgb), 0.12); border-color: rgba(var(--gold-rgb), 0.55); }
+
+/* globals.css:2824 */
+.oi-btn:focus-visible { outline: 2px solid rgba(var(--gold-rgb), 0.5); outline-offset: 2px; }
+
+/* globals.css:2825 */
+.oi-btn:disabled { opacity: 0.4; pointer-events: none; }
+
+/* globals.css:198 */
+.styled-scrollbar::-webkit-scrollbar { width: 3px; }
+
+/* globals.css:199 */
+.styled-scrollbar::-webkit-scrollbar-track { background: transparent; }
+
+/* globals.css:200 */
+.styled-scrollbar::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 10px; }
+
+/* globals.css:201 */
+.styled-scrollbar::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+
+/* globals.css:202 */
+.styled-scrollbar { scrollbar-width: thin; scrollbar-color: var(--scrollbar-thumb) transparent; }

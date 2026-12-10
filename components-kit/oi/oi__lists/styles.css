@@ -1,0 +1,14 @@
+/* Generated from src/app/globals.css: the rules and keyframes oi/lists uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:2776 */
+.oi-glass, .tool-glass {
+  background: var(--oi-surface);
+  border-color: rgba(var(--gold-rgb), 0.13);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(var(--gold-rgb), 0.07) inset;
+}
+
+/* globals.css:2781 */
+.oi-glass:hover, .tool-glass:hover { border-color: rgba(var(--gold-rgb), 0.2); }
+
+/* globals.css:2826 */
+.oi-select option { background: var(--oi-solid); }

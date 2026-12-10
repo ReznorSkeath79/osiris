@@ -1,0 +1,35 @@
+/* Generated from src/app/globals.css: the rules and keyframes SharePanel uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:207 */
+.glass-panel {
+  background: var(--bg-panel);
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  border: 1px solid var(--border-primary);
+  border-radius: 14px;
+  box-shadow:
+    0 4px 30px rgba(0, 0, 0, 0.5),
+    0 1px 0 rgba(var(--gold-rgb), 0.06) inset,
+    0 -1px 0 rgba(0, 0, 0, 0.3) inset;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* globals.css:219 */
+.glass-panel:hover {
+  border-color: rgba(var(--gold-rgb), 0.22);
+}
+
+/* globals.css:249 */
+.hud-text {
+  font-family: var(--font-hud);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* globals.css:233 */
+.osiris-glow {
+  box-shadow:
+    0 0 20px rgba(var(--gold-rgb), 0.12),
+    0 0 60px rgba(var(--gold-rgb), 0.06),
+    0 4px 30px rgba(0, 0, 0, 0.5);
+}

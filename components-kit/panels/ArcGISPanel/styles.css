@@ -1,0 +1,48 @@
+/* Generated from src/app/globals.css: the rules and keyframes ArcGISPanel uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:772 */
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+}
+
+/* globals.css:779 */
+.skeleton-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(var(--gold-rgb), 0.06) 25%,
+    rgba(var(--gold-rgb), 0.12) 50%,
+    rgba(var(--gold-rgb), 0.06) 75%,
+    transparent 100%
+  );
+  transform: translateX(-100%);
+  animation: skeleton-sweep 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform;
+}
+
+/* globals.css:198 */
+.styled-scrollbar::-webkit-scrollbar { width: 3px; }
+
+/* globals.css:199 */
+.styled-scrollbar::-webkit-scrollbar-track { background: transparent; }
+
+/* globals.css:200 */
+.styled-scrollbar::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 10px; }
+
+/* globals.css:201 */
+.styled-scrollbar::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+
+/* globals.css:202 */
+.styled-scrollbar { scrollbar-width: thin; scrollbar-color: var(--scrollbar-thumb) transparent; }
+
+/* keyframes */
+@keyframes skeleton-sweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}

@@ -1,0 +1,39 @@
+/* Generated from src/app/globals.css: the rules and keyframes CctvPreviews uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:897 */
+[data-flip="above"] .cctv-stem-up,
+[data-flip="below"] .cctv-stem-down,
+[data-flip="none"] .cctv-stem { display: none; }
+
+/* globals.css:883 */
+.cctv-tile {
+  transform-origin: 50% 100%;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), filter 0.18s ease;
+}
+
+/* globals.css:887 */
+.cctv-tile:hover,
+.cctv-tile:focus-visible {
+  /* Lifting rather than scaling: a scaled tile resamples the frame inside it,
+     and at this size that reads as the camera going soft. */
+  transform: translateY(-3px);
+  filter: brightness(1.12) drop-shadow(0 0 10px color-mix(in srgb, var(--map-cctv) 30%, transparent));
+}
+
+/* keyframes */
+@keyframes scan-line-sweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(calc(100vh));
+    opacity: 0;
+  }
+}

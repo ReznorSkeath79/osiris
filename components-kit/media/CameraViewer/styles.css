@@ -1,0 +1,7 @@
+/* Generated from src/app/globals.css: the rules and keyframes CameraViewer uses. Do not edit; rerun inventory.mjs. */
+
+/* keyframes */
+@keyframes progress-glow-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}

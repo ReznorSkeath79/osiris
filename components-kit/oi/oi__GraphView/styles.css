@@ -1,0 +1,26 @@
+/* Generated from src/app/globals.css: the rules and keyframes oi/GraphView uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:249 */
+.hud-text {
+  font-family: var(--font-hud);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* globals.css:2839 */
+g.oi-graph-in { animation: oi-graph-in 0.7s ease-out both; }
+
+/* globals.css:2840 */
+path.oi-graph-in { animation: oi-edge-in 0.9s ease-out both; }
+
+/* globals.css:2841 */
+.oi-graph-ping { transform-box: fill-box; transform-origin: center; animation: oi-graph-ping 1.6s ease-out infinite; }
+
+/* keyframes */
+@keyframes oi-edge-in { from { stroke-opacity: 0; } to { stroke-opacity: 1; } }
+
+/* keyframes */
+@keyframes oi-graph-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* keyframes */
+@keyframes oi-graph-ping { from { transform: scale(0.75); opacity: 0.9; } to { transform: scale(1.6); opacity: 0; } }

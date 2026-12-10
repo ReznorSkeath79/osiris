@@ -1,0 +1,13 @@
+/* Generated from src/app/globals.css: the rules and keyframes GlobalStatusBar uses. Do not edit; rerun inventory.mjs. */
+
+/* globals.css:320 */
+.animate-ticker {
+  animation: ticker-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+/* keyframes */
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
